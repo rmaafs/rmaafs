@@ -9,7 +9,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-2%2C845%20hrs%2018%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-717%20hrs%2029%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-717%20hrs%2030%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -52,32 +52,32 @@ Sunday                   674 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    18 hrs 28 mins      ███████████░░░░░░░░░░░░░░   43.97 % 
-Markdown                 10 hrs 3 mins       ██████░░░░░░░░░░░░░░░░░░░   23.93 % 
-Python                   5 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
-JavaScript               4 hrs 53 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
-Bash                     59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
+Other                    17 hrs 14 mins      ███████████░░░░░░░░░░░░░░   42.26 % 
+Markdown                 10 hrs 3 mins       ██████░░░░░░░░░░░░░░░░░░░   24.66 % 
+Python                   5 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
+JavaScript               4 hrs 53 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
+Bash                     59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
 
 🔥 Editors: 
-Claude Code              38 hrs 59 mins      ███████████████████████░░   92.78 % 
-Zoom                     2 hrs 54 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.92 % 
-Codex Vscode             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
-ChatGPT                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Claude Code              37 hrs 45 mins      ███████████████████████░░   92.56 % 
+Zoom                     2 hrs 54 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
+Codex Vscode             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
+ChatGPT                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 31 hrs 54 mins (75.9%)
+⏱ AI Coding Time: 30 hrs 40 mins (75.19%)
 
 ✍️ 12,782 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 17,718,143 Input Tokens, 3,254,538 Output Tokens
+🔤 17,558,766 Input Tokens, 3,191,760 Output Tokens
 
-💵 $453.14 Estimated AI Cost This Week
+💵 $449.65 Estimated AI Cost This Week
 
-🧠 70 AI Sessions, 676 AI Prompts
+🧠 70 AI Sessions, 644 AI Prompts
 
 Opus                     12,617 lines        █████████████████████░░░░   84.92 % 
 Fable                    2,240 lines         ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
@@ -87,8 +87,8 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,509 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
+📚 Verbose Prompter — average 1,580 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -105,7 +105,7 @@ Assembly                 1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 11:08:32 UTC
+ Last Updated on 07/12/2026 11:09:23 UTC
 <!--END_SECTION:waka-->
 
 > "La magia únicamente ocurre cuándo los tecnológicos usan algo que no existe en el mundo físico, los bits."<br>
