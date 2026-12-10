@@ -7,9 +7,9 @@
 [![Facebook Badge](https://img.shields.io/badge/-rmaafs-046CE4?style=flat&logo=Facebook&logoColor=white&link=https://www.facebook.com/rmaafs/)](https://www.facebook.com/rmaafs/)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C850%20hrs%2015%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C852%20hrs%2052%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-723%20hrs%2040%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-726%20hrs%2049%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -19,7 +19,7 @@
 
 > 📦 1.5 MB Used in GitHub's Storage 
  > 
-> 🏆 3,524 Contributions in the Year 2026
+> 🏆 3,528 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -30,21 +30,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                212 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 % 
-🌆 Daytime                1463 commits        ██████░░░░░░░░░░░░░░░░░░░   25.84 % 
-🌃 Evening                2599 commits        ███████████░░░░░░░░░░░░░░   45.91 % 
-🌙 Night                  1387 commits        ██████░░░░░░░░░░░░░░░░░░░   24.50 % 
+🌞 Morning                214 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
+🌆 Daytime                1463 commits        ██████░░░░░░░░░░░░░░░░░░░   25.83 % 
+🌃 Evening                2599 commits        ███████████░░░░░░░░░░░░░░   45.89 % 
+🌙 Night                  1387 commits        ██████░░░░░░░░░░░░░░░░░░░   24.49 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   623 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.01 % 
-Tuesday                  935 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.52 % 
-Wednesday                995 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
-Thursday                 972 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
+Monday                   623 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
+Tuesday                  935 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
+Wednesday                997 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.61 % 
+Thursday                 972 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
 Friday                   846 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.94 % 
 Saturday                 616 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
-Sunday                   674 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
+Sunday                   674 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.90 % 
 ```
 
 
@@ -52,42 +52,42 @@ Sunday                   674 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    17 hrs 19 mins      ███████████░░░░░░░░░░░░░░   42.30 % 
-Markdown                 8 hrs 39 mins       █████░░░░░░░░░░░░░░░░░░░░   21.14 % 
-Python                   5 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
-JavaScript               4 hrs 53 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
-TypeScript               1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.59 % 
+Other                    13 hrs 53 mins      ██████████░░░░░░░░░░░░░░░   39.08 % 
+Markdown                 6 hrs 53 mins       █████░░░░░░░░░░░░░░░░░░░░   19.38 % 
+Python                   5 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
+JavaScript               4 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
+TypeScript               1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.99 % 
 
 🔥 Editors: 
-Claude Code              38 hrs 28 mins      ███████████████████████░░   93.92 % 
-Zoom                     2 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
-Codex Vscode             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
+Claude Code              33 hrs 28 mins      ████████████████████████░   94.19 % 
+Zoom                     1 hr 59 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+Codex Vscode             3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 ChatGPT                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
-Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 30 hrs 40 mins (74.87%)
+⏱ AI Coding Time: 26 hrs 53 mins (75.66%)
 
-✍️ 14,348 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 13,025 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 20,995,037 Input Tokens, 3,555,032 Output Tokens
+🔤 19,264,306 Input Tokens, 3,461,292 Output Tokens
 
-💵 $563.78 Estimated AI Cost This Week
+💵 $560.77 Estimated AI Cost This Week
 
-🧠 82 AI Sessions, 666 AI Prompts
+🧠 73 AI Sessions, 612 AI Prompts
 
-Opus                     14,690 lines        ██████████████████████░░░   88.50 % 
-Fable                    1,909 lines         ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
+Opus                     13,724 lines        ███████████████████████░░   91.00 % 
+Fable                    1,357 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,616 characters per prompt
+📚 Verbose Prompter — average 1,517 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -95,17 +95,17 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 **I Mostly Code in Python** 
 
 ```text
-Python                   70 repos            ███████░░░░░░░░░░░░░░░░░░   29.91 % 
-JavaScript               58 repos            ██████░░░░░░░░░░░░░░░░░░░   24.79 % 
-Java                     35 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.96 % 
-TypeScript               25 repos            ███░░░░░░░░░░░░░░░░░░░░░░   10.68 % 
+Python                   71 repos            ████████░░░░░░░░░░░░░░░░░   30.21 % 
+JavaScript               58 repos            ██████░░░░░░░░░░░░░░░░░░░   24.68 % 
+Java                     35 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.89 % 
+TypeScript               25 repos            ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
 Assembly                 1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 ```
 
 
 
 
- Last Updated on 09/12/2026 11:10:31 UTC
+ Last Updated on 10/12/2026 11:10:40 UTC
 <!--END_SECTION:waka-->
 
 > "La magia únicamente ocurre cuándo los tecnológicos usan algo que no existe en el mundo físico, los bits."<br>
