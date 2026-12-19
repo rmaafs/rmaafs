@@ -7,11 +7,11 @@
 [![Facebook Badge](https://img.shields.io/badge/-rmaafs-046CE4?style=flat&logo=Facebook&logoColor=white&link=https://www.facebook.com/rmaafs/)](https://www.facebook.com/rmaafs/)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C865%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C866%20hrs%2044%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-748%20hrs%2044%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-750%20hrs%205%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-15.84%20million%20lines%20of%20code-blue?style=flat)
 
@@ -19,7 +19,7 @@
 
 > 📦 1.5 MB Used in GitHub's Storage 
  > 
-> 🏆 3,617 Contributions in the Year 2026
+> 🏆 3,620 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -31,9 +31,9 @@
 
 ```text
 🌞 Morning                214 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
-🌆 Daytime                1484 commits        ███████░░░░░░░░░░░░░░░░░░   26.02 % 
-🌃 Evening                2619 commits        ███████████░░░░░░░░░░░░░░   45.92 % 
-🌙 Night                  1387 commits        ██████░░░░░░░░░░░░░░░░░░░   24.32 % 
+🌆 Daytime                1485 commits        ███████░░░░░░░░░░░░░░░░░░   26.03 % 
+🌃 Evening                2619 commits        ███████████░░░░░░░░░░░░░░   45.91 % 
+🌙 Night                  1387 commits        ██████░░░░░░░░░░░░░░░░░░░   24.31 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
@@ -41,10 +41,10 @@
 Monday                   629 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.03 % 
 Tuesday                  936 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.41 % 
 Wednesday                1007 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-Thursday                 994 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.43 % 
-Friday                   848 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.87 % 
+Thursday                 994 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.42 % 
+Friday                   849 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
 Saturday                 616 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
-Sunday                   674 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.82 % 
+Sunday                   674 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
 ```
 
 
@@ -52,43 +52,43 @@ Sunday                   674 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    18 hrs 50 mins      ███████████████░░░░░░░░░░   59.49 % 
-Markdown                 8 hrs 2 mins        ██████░░░░░░░░░░░░░░░░░░░   25.37 % 
-Bash                     1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
-JavaScript               1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
-Python                   53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
+Other                    14 hrs 40 mins      ████████████████░░░░░░░░░   63.99 % 
+Markdown                 4 hrs 56 mins       █████░░░░░░░░░░░░░░░░░░░░   21.58 % 
+Bash                     1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
+Text                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.05 % 
+Python                   31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
 
 🔥 Editors: 
-Claude Code              25 hrs 24 mins      ████████████████████░░░░░   80.21 % 
-Zoom                     4 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.36 % 
-ClaudeDuet               1 hr 42 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
-Codex Vscode             14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
-Claude                   5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
+Claude Code              18 hrs 15 mins      ████████████████████░░░░░   79.60 % 
+ClaudeDuet               2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
+Zoom                     1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.63 % 
+Claude                   13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
+Codex Vscode             9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 hrs 41 mins (65.33%)
+⏱ AI Coding Time: 13 hrs 22 mins (58.35%)
 
-✍️ 5,056 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 4,031 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 21,010,112 Input Tokens, 2,419,526 Output Tokens
+🔤 15,789,561 Input Tokens, 1,642,213 Output Tokens
 
-💵 $356.22 Estimated AI Cost This Week
+💵 $308.06 Estimated AI Cost This Week
 
-🧠 83 AI Sessions, 612 AI Prompts
+🧠 78 AI Sessions, 480 AI Prompts
 
-Fable                    4,066 lines         ████████████████████░░░░░   79.54 % 
-Opus                     1,046 lines         █████░░░░░░░░░░░░░░░░░░░░   20.46 % 
+Fable                    3,453 lines         █████████████████████░░░░   85.20 % 
+Opus                     600 lines           ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,216 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📚 Verbose Prompter — average 1,721 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -105,7 +105,7 @@ Go                       1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 11:08:07 UTC
+ Last Updated on 19/12/2026 11:07:24 UTC
 <!--END_SECTION:waka-->
 
 > "La magia únicamente ocurre cuándo los tecnológicos usan algo que no existe en el mundo físico, los bits."<br>
