@@ -7,9 +7,9 @@
 [![Facebook Badge](https://img.shields.io/badge/-rmaafs-046CE4?style=flat&logo=Facebook&logoColor=white&link=https://www.facebook.com/rmaafs/)](https://www.facebook.com/rmaafs/)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C894%20hrs%2052%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C895%20hrs%2022%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-817%20hrs%2017%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-823%20hrs%2048%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -19,7 +19,7 @@
 
 > 📦 1.5 MB Used in GitHub's Storage 
  > 
-> 🏆 3,740 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -52,52 +52,52 @@ Sunday                   674 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    43 hrs 23 mins      █████████████████░░░░░░░░   68.55 % 
-Markdown                 8 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
-CSV                      3 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
-Git Config               2 hrs 45 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
-Text                     1 hr 46 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
+Other                    52 hrs 46 mins      ███████████████████░░░░░░   76.48 % 
+Markdown                 7 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
+CSV                      3 hrs 55 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
+Git Config               2 hrs 45 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+Text                     1 hr 46 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.58 % 
 
 🔥 Editors: 
-Claude Code              61 hrs 14 mins      ████████████████████████░   96.71 % 
-ClaudeDuet               1 hr 13 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
-Zoom                     34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.91 % 
-Codex Vscode             12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
+Claude Code              66 hrs 44 mins      ████████████████████████░   96.83 % 
+ClaudeDuet               1 hr 21 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
+Zoom                     34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
+Codex Vscode             11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
 Terminal                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 58 hrs 47 mins (92.88%)
+⏱ AI Coding Time: 64 hrs 2 mins (92.94%)
 
-✍️ 6,523 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,137 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 42,043,592 Input Tokens, 6,984,701 Output Tokens
+🔤 36,085,770 Input Tokens, 6,206,898 Output Tokens
 
-💵 $752.47 Estimated AI Cost This Week
+💵 $704.51 Estimated AI Cost This Week
 
-🧠 61 AI Sessions, 820 AI Prompts
+🧠 57 AI Sessions, 785 AI Prompts
 
-Opus                     5,388 lines         ████████████████████░░░░░   78.06 % 
-Fable                    1,514 lines         █████░░░░░░░░░░░░░░░░░░░░   21.94 % 
+Opus                     1,754 lines         ████████████████████░░░░░   79.08 % 
+Fable                    464 lines           █████░░░░░░░░░░░░░░░░░░░░   20.92 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,010 characters per prompt
-🔁 Iterative Prompter — average 13 prompts per session
+📚 Verbose Prompter — average 1,784 characters per prompt
+🔁 Iterative Prompter — average 14 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   71 repos            ███████░░░░░░░░░░░░░░░░░░   29.83 % 
-Java                     35 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.71 % 
-HTML                     11 repos            █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+Python                   72 repos            ████████░░░░░░░░░░░░░░░░░   30.13 % 
+Java                     35 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
+HTML                     11 repos            █░░░░░░░░░░░░░░░░░░░░░░░░   04.60 % 
 Dart                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
 Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
 ```
@@ -105,7 +105,7 @@ Go                       1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 11:08:06 UTC
+ Last Updated on 01/01/2027 11:08:00 UTC
 <!--END_SECTION:waka-->
 
 > "La magia únicamente ocurre cuándo los tecnológicos usan algo que no existe en el mundo físico, los bits."<br>
